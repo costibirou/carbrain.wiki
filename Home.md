@@ -40,3 +40,11 @@ http://www.learningaboutelectronics.com/Articles/Program-AVR-chip-using-a-USBASP
 ![24 gauge wire kit](https://github.com/costibirou/carbrain/blob/main/pictures/hookup-wire-kit.jpeg)
 
 </details>
+
+6. 2 x NRF24
+<details>
+<summary>NRF 24</summary>
+
+![2 x NRF24](https://github.com/costibirou/carbrain/blob/main/pictures/two-nrf74-transmitter-receiver.jpeg)
+
+</details>
