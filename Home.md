@@ -28,6 +28,8 @@ http://www.learningaboutelectronics.com/Articles/Program-AVR-chip-using-a-USBASP
 
 5. Hookup wire kit
 <details>
-<summary>Hookup Wire kit - 24 Gauge solid wire</summary>
+<summary>Hookup Wire kit 24 Gauge solid wire</summary>
+
 ![24 gauge wire kit](https://github.com/costibirou/carbrain/blob/main/pictures/hookup-wire-kit.jpeg)
+
 </details>
