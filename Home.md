@@ -26,6 +26,13 @@ http://www.learningaboutelectronics.com/Articles/Program-AVR-chip-using-a-USBASP
 
 4. Two joysticks
 
+<details>
+<summary>Two joysticks</summary>
+
+![2 joysticks](https://github.com/costibirou/carbrain/blob/main/pictures/two-joysticks.jpeg)
+
+</details>
+
 5. Hookup wire kit
 <details>
 <summary>Hookup Wire kit 24 Gauge solid wire</summary>
