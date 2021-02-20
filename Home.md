@@ -16,8 +16,18 @@ This project is about taking over a toy car and controlling it with arduino.
 2. AVR Programmer
 http://www.learningaboutelectronics.com/Articles/Program-AVR-chip-using-a-USBASP-with-10-pin-cable.php
 <details>
+<summary>AVR Programmer</summary>
 [AVR Programmer](https://github.com/costibirou/carbrain/blob/main/pictures/USBASP-USB-AVR-Programmer.jpeg)
 </details>
 
 3. Two Arduino Nano
+
 [Arduino Nano](https://www.arduino.cc/en/pmwiki.php?n=Main/ArduinoBoardNano)
+
+4. Two joysticks
+
+5. Hookup wire kit
+<detail>
+<summary>Hookup Wire kit - 24 Gauge solid wire</summary>
+![](https://github.com/costibirou/carbrain/blob/main/pictures/hookup-wire-kit.jpeg)
+</detail>
