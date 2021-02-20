@@ -12,3 +12,5 @@ This project is about taking over a toy car and controlling it with arduino.
 ![Car with remote](https://github.com/costibirou/carbrain/blob/main/pictures/car-with-remote.jpeg)
 
 </details>
+
+2. 
