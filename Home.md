@@ -13,4 +13,11 @@ This project is about taking over a toy car and controlling it with arduino.
 
 </details>
 
-2. 
+2. AVR Programmer
+http://www.learningaboutelectronics.com/Articles/Program-AVR-chip-using-a-USBASP-with-10-pin-cable.php
+<details>
+<summary>AVR Programmer</summary>
+
+![AVR Programmer](https://github.com/costibirou/carbrain/blob/main/pictures/USBASP-USB-AVR-Programmer.jpeg)
+
+</details>
